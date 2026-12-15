@@ -1,6 +1,6 @@
 # Story Mode Collectibles
 
-⚠️ This is a TLD Community Mod, which may or may not be maintained in the future. ⚠️ 
+ℹ️ This is a TLD Community Mod, which may or may not be maintained in the future. ℹ️ 
 
 A mod that adds some collectible items from Wintermute to Survival Mode.
 
